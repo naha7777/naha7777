@@ -5,8 +5,8 @@
 ## 👾 About Me
  
 🎓 Student at **42 Le Havre**\
-💻 Currently working on **The_Answer_Protocol**\
-🌱 Learning **C | Shell | Python | JavaScript | Vue.js | HTML5 | CSS | GoLang**  
+💻 Currently working on **treenity**\
+🌱 Learning **C | Shell | Python | JavaScript | Vue.js | HTML5 | CSS | GoLang | C++**  
 
 <br>
 
