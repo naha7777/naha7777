@@ -5,7 +5,7 @@
 ## 👾 About Me
  
 🎓 Student at **42 Le Havre**\
-💻 Currently working on **treenity**\
+💻 Currently working on **treenity**, **hackaton transdev**\
 🌱 Learning **C | Shell | Python | JavaScript | Vue.js | HTML5 | CSS | GoLang | C++**  
 
 <br>
