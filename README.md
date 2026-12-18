@@ -5,7 +5,7 @@
 ## 👾 About Me
  
 🎓 Student at **42 Le Havre**\
-💻 Currently working on **rest during my vacation**\
+💻 Currently working on **getting some rest**\
 🌱 Learning **C | Shell | Python | JavaScript | Vue.js | HTML5 | CSS | GoLang | C++**  
 
 <br>
