@@ -5,7 +5,7 @@
 ## 👾 About Me
  
 🎓 Student at **42 Le Havre**\
-💻 Currently working on **treenity**\
+💻 Currently working on **rest during my vacation**\
 🌱 Learning **C | Shell | Python | JavaScript | Vue.js | HTML5 | CSS | GoLang | C++**  
 
 <br>
@@ -79,8 +79,8 @@
 [![dates](https://img.shields.io/badge/Nov_5th_2026_→_Nov_30th_2026-blue?style=for-the-badge)](https://github.com/naha7777/The_Answer_Protocol)
 
 [![circle](https://img.shields.io/badge/Circle_5-red?style=for-the-badge)](https://github.com/naha7777/Treenity)
-[![Treenity](https://img.shields.io/badge/Treenity-%2F100-forestgreen?style=for-the-badge)](https://github.com/naha7777/Treenity)
-[![dates](https://img.shields.io/badge/Dec_2th_2026_→_-blue?style=for-the-badge)](https://github.com/naha7777/Treenity)
+[![Treenity](https://img.shields.io/badge/Treenity-99%2F100-forestgreen?style=for-the-badge)](https://github.com/naha7777/Treenity)
+[![dates](https://img.shields.io/badge/Dec_2th_2026_→_Dec_17th_2026-blue?style=for-the-badge)](https://github.com/naha7777/Treenity)
 
 [![circle](https://img.shields.io/badge/Circle_6-red?style=for-the-badge)](https://github.com/jd-fgc/Transcendance)
 [![ft_Transcendence](https://img.shields.io/badge/Transcendence-125%2F100-forestgreen?style=for-the-badge)](https://github.com/jd-fgc/Transcendance)
